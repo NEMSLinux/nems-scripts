@@ -50,5 +50,9 @@ fi
   chown root:root /var/log/nems/nems-userctl.log
   chmod 0600 /var/log/nems/nems-userctl.log
 
+  # Ensure www-data owns the database folder
+  chown www-data:www-data /usr/local/share/nems/database
+  chmod 0775 /usr/local/share/nems/database
+
 # Enable modern ZRAM
 systemctl enable nems-zram.service

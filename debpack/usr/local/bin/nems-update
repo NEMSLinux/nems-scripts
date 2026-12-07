@@ -102,6 +102,10 @@ else
   apt-get install --only-upgrade -y nems-kiosk
   echo
 
+  echo "nems-api ... "
+  apt-get install --only-upgrade -y nems-api
+  echo
+
   # NEMS AI is a bit different: Entirely skip it unless the user has installed it (it is not pre-installed with NEMS Linux and only installed by the user manually).
   if dpkg-query -W -f='${Status}' nems-ai 2>/dev/null | grep -q "ok installed"; then
     echo "nems-ai ... "

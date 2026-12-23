@@ -102,6 +102,10 @@ else
   apt-get install --only-upgrade -y nems-kiosk
   echo
 
+  echo "nems-tts ... "
+  apt-get install --only-upgrade -y nems-tts
+  echo
+
   echo "nems-api ... "
   apt-get install --only-upgrade -y nems-api
   echo
